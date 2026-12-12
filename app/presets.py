@@ -1,0 +1,127 @@
+"""Caption style presets and aspect-ratio presets with TikTok/Reels safe zones."""
+
+from __future__ import annotations
+
+from typing import Any
+
+CAPTION_STYLES: dict[str, dict[str, Any]] = {
+    "hormozi-gold": {
+        "id": "hormozi-gold",
+        "name": "High-Contrast Gold Pop",
+        "description": "Bold uppercase captions with warm gold active-word highlight and crisp dark outline — top performer for UGC hooks.",
+        "font_family": "LiberationSans-Bold",
+        "font_size_ratio": 0.056,
+        "text_color": "#FFFFFF",
+        "highlight_color": "#F59E0B",
+        "stroke_color": "#09090B",
+        "stroke_width": 4,
+        "box_bg": "rgba(9,9,11,0.58)",
+        "uppercase": True,
+        "words_per_line": 3,
+        "position_y_ratio": 0.68,
+    },
+    "obsidian-violet": {
+        "id": "obsidian-violet",
+        "name": "AI Commerce Violet",
+        "description": "Clean modern sans-serif on obsidian pill backdrop with electric violet active-word emphasis.",
+        "font_family": "LiberationSans-Bold",
+        "font_size_ratio": 0.052,
+        "text_color": "#F4F4F5",
+        "highlight_color": "#8B5CF6",
+        "stroke_color": "#09090B",
+        "stroke_width": 3,
+        "box_bg": "rgba(10,10,11,0.78)",
+        "uppercase": False,
+        "words_per_line": 4,
+        "position_y_ratio": 0.70,
+    },
+    "editorial-clean": {
+        "id": "editorial-clean",
+        "name": "Luxury Editorial Minimal",
+        "description": "Subtle champagne highlight with refined tracking for jewelry, beauty, and skincare founder stories.",
+        "font_family": "LiberationSans-Bold",
+        "font_size_ratio": 0.048,
+        "text_color": "#FAF8F5",
+        "highlight_color": "#EAB308",
+        "stroke_color": "#18181B",
+        "stroke_width": 2,
+        "box_bg": "rgba(24,24,27,0.45)",
+        "uppercase": False,
+        "words_per_line": 4,
+        "position_y_ratio": 0.72,
+    },
+    "kinetic-emerald": {
+        "id": "kinetic-emerald",
+        "name": "Direct Response Emerald",
+        "description": "Punchy conversion captions highlighting proof stats and discount offers in vivid emerald.",
+        "font_family": "LiberationSans-Bold",
+        "font_size_ratio": 0.055,
+        "text_color": "#FFFFFF",
+        "highlight_color": "#10B981",
+        "stroke_color": "#052E16",
+        "stroke_width": 4,
+        "box_bg": "rgba(9,9,11,0.62)",
+        "uppercase": True,
+        "words_per_line": 3,
+        "position_y_ratio": 0.67,
+    },
+}
+
+ASPECT_RATIO_PRESETS: dict[str, dict[str, Any]] = {
+    "9:16": {
+        "id": "9:16",
+        "name": "Vertical Reels / TikTok / Shorts",
+        "platforms": ["TikTok", "Instagram Reels", "Meta Stories", "YouTube Shorts"],
+        "width": 1080,
+        "height": 1920,
+        "demo_width": 270,
+        "demo_height": 480,
+        "safe_zone": {
+            "top_pct": 14,
+            "bottom_pct": 22,
+            "left_pct": 6,
+            "right_pct": 16,
+            "notes": "Avoid top 14% (status/handle bar), right 16% (like/comment/share rail), and bottom 22% (caption + CTA button).",
+        },
+    },
+    "4:5": {
+        "id": "4:5",
+        "name": "Meta Feed Portrait",
+        "platforms": ["Instagram Feed", "Facebook Feed"],
+        "width": 1080,
+        "height": 1350,
+        "demo_width": 320,
+        "demo_height": 400,
+        "safe_zone": {
+            "top_pct": 8,
+            "bottom_pct": 12,
+            "left_pct": 6,
+            "right_pct": 6,
+            "notes": "Keep headline hooks and subtitles inside central 80% vertical band to avoid feed crop.",
+        },
+    },
+    "1:1": {
+        "id": "1:1",
+        "name": "Square Carousel / Retargeting",
+        "platforms": ["Meta Feed Square", "Pinterest", "PDP Embed"],
+        "width": 1080,
+        "height": 1080,
+        "demo_width": 360,
+        "demo_height": 360,
+        "safe_zone": {
+            "top_pct": 8,
+            "bottom_pct": 10,
+            "left_pct": 6,
+            "right_pct": 6,
+            "notes": "Uniform 6–10% safe margin for product badges and captions.",
+        },
+    },
+}
+
+BEAT_TYPE_META: dict[str, dict[str, str]] = {
+    "hook": {"label": "Hook", "color": "#F59E0B", "goal": "Pattern interrupt & thumb-stop in 0–3s"},
+    "problem": {"label": "Problem", "color": "#EF4444", "goal": "Agitate the visceral pain point"},
+    "proof": {"label": "Proof", "color": "#10B981", "goal": "Visual demonstration, social proof, or clinical test"},
+    "offer": {"label": "Offer", "color": "#8B5CF6", "goal": "Value stack, bundle, guarantee, or urgency"},
+    "cta": {"label": "CTA", "color": "#3B82F6", "goal": "Clear single next step to convert"},
+}

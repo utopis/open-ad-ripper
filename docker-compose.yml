@@ -1,0 +1,22 @@
+services:
+  web:
+    build: .
+    container_name: open-ad-ripper
+    env_file:
+      - .env
+    environment:
+      PORT: ${PORT:-8105}
+      DATABASE_URL: ${DATABASE_URL:-sqlite:///./data/ad_ripper.db}
+      MEDIA_DIR: ${MEDIA_DIR:-./data/media}
+      FORWARDED_ALLOW_IPS: ${FORWARDED_ALLOW_IPS:-127.0.0.1,::1,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,fc00::/7}
+    ports:
+      - "${PORT:-8105}:${PORT:-8105}"
+    volumes:
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os, urllib.request; urllib.request.urlopen(f'http://127.0.0.1:{os.getenv(\"PORT\", \"8105\")}/api/health', timeout=5)"]
+      interval: 15s
+      timeout: 5s
+      start_period: 25s
+      retries: 3
+    restart: unless-stopped
