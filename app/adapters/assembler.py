@@ -170,7 +170,7 @@ def assemble_video_variants(
     job_slug: str,
     brand_name: str,
     cta_text: str,
-    caption_style_id: str = "hormozi-gold",
+    caption_style_id: str = "high-contrast-gold",
     aspect_ratios: list[str] | None = None,
     low_res_demo: bool = True,
 ) -> list[RenderedVariant]:
@@ -178,7 +178,7 @@ def assemble_video_variants(
     from moviepy import CompositeVideoClip, ImageClip, VideoFileClip, concatenate_videoclips
 
     output_dir.mkdir(parents=True, exist_ok=True)
-    style = CAPTION_STYLES.get(caption_style_id, CAPTION_STYLES["hormozi-gold"])
+    style = CAPTION_STYLES.get(caption_style_id, CAPTION_STYLES["high-contrast-gold"])
     ratios = [r for r in (aspect_ratios or ["9:16"]) if r in ASPECT_RATIO_PRESETS] or ["9:16"]
 
     opened_clips = [VideoFileClip(str(p)) for p in input_clip_paths if p.exists()]

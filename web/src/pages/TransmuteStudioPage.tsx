@@ -65,7 +65,7 @@ export function TransmuteStudioPage({
   const [confirmDelete, setConfirmDelete] = useState(false);
 
   // Assembly controls
-  const [captionStyle, setCaptionStyle] = useState("hormozi-gold");
+  const [captionStyle, setCaptionStyle] = useState("high-contrast-gold");
   const [aspectRatios, setAspectRatios] = useState<string[]>(["9:16"]);
   const [removeSilence, setRemoveSilence] = useState(true);
   const [previewAspect, setPreviewAspect] = useState("9:16");

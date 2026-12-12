@@ -91,7 +91,7 @@ def test_real_local_media_pipeline_end_to_end(tmp_path: Path) -> None:
         job_slug="unit_test",
         brand_name="Aurelia Cove",
         cta_text="Shop Now",
-        caption_style_id="hormozi-gold",
+        caption_style_id="high-contrast-gold",
         aspect_ratios=["9:16"],
         low_res_demo=True,
     )

@@ -5,8 +5,8 @@ from __future__ import annotations
 from typing import Any
 
 CAPTION_STYLES: dict[str, dict[str, Any]] = {
-    "hormozi-gold": {
-        "id": "hormozi-gold",
+    "high-contrast-gold": {
+        "id": "high-contrast-gold",
         "name": "High-Contrast Gold Pop",
         "description": "Bold uppercase captions with warm gold active-word highlight and crisp dark outline — top performer for UGC hooks.",
         "font_family": "LiberationSans-Bold",

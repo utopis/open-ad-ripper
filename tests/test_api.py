@@ -233,14 +233,14 @@ def test_validation_rejects_bad_inputs_with_4xx(client: TestClient) -> None:
     assert (
         client.post(
             "/api/assemble",
-            json={"script_id": sid, "caption_style": "hormozi-gold", "aspect_ratios": ["99:1"]},
+            json={"script_id": sid, "caption_style": "high-contrast-gold", "aspect_ratios": ["99:1"]},
         ).status_code
         == 422
     )
     assert (
         client.post(
             "/api/assemble",
-            json={"script_id": sid, "caption_style": "hormozi-gold", "aspect_ratios": []},
+            json={"script_id": sid, "caption_style": "high-contrast-gold", "aspect_ratios": []},
         ).status_code
         == 422
     )
