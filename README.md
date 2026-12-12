@@ -1,6 +1,6 @@
-# Open Ad Ripper — Free Self-Hosted Atria / Opus Clip Alternative
+# Open Ad Ripper — Free Self-Hosted AI Ad Ripper & Auto-Editor
 
-Stop paying **$50–$300/mo** for Atria AI, Foreplay Brief, Opus Clip, or Submagic just to break down winning ads, rewrite scripts for your brand, and auto-cut vertical edits with captions.
+Stop paying **$50–$300/mo** for ad-breakdown and AI-clipping subscriptions just to break down winning ads, rewrite scripts for your brand, and auto-cut vertical edits with captions.
 
 **Open Ad Ripper** is a free, open-source, obsidian dark-mode ad ripper, beat breakdown engine, brand script transmuter, and auto-editor built by the **[AI Commerce Community](https://ai-commerce-community.up.railway.app)**. Run it locally on your own Mac or Linux machine for **$0/mo** — no per-seat fees, no credit limits, and nothing touches your live store or ad accounts.
 
