@@ -14,11 +14,13 @@ web/dist/
 npm-debug.log*
 
 # Local data & generated media
+*.db
+*.sqlite*
 data/*.db
 data/*.db-journal
 data/*.db-wal
 data/*.db-shm
-data/*.duckdb
+data/*.duckdb*
 data/media/
 
 # Secrets & local config

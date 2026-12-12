@@ -26,7 +26,7 @@ export function TopBar({
   const hasDemoData = Boolean(health?.demo_data_loaded);
 
   return (
-    <header className="sticky top-0 z-20 min-h-16 px-4 sm:px-6 py-2.5 border-b border-zinc-200 dark:border-zinc-800/80 bg-white/90 dark:bg-[#0a0a0b]/90 backdrop-blur-md flex items-center justify-between gap-3">
+    <header className="sticky top-0 z-20 min-h-16 px-4 sm:px-6 py-2.5 border-b border-zinc-200 dark:border-white/[0.06] bg-white/90 dark:bg-[#06070c]/80 backdrop-blur-xl flex items-center justify-between gap-3">
       <div className="flex items-center gap-3 min-w-0">
         <button
           type="button"

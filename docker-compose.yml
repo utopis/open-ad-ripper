@@ -3,8 +3,7 @@ services:
     build: .
     container_name: open-ad-ripper
     env_file:
-      - path: .env
-        required: false
+      - .env
     environment:
       PORT: ${PORT:-8105}
       DATABASE_URL: ${DATABASE_URL:-sqlite:///./data/ad_ripper.db}

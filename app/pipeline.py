@@ -441,7 +441,7 @@ def enqueue_render_job(
     script_id: int,
     clip_paths: list[str] | None = None,
     use_demo: bool = True,
-    caption_style: str = "high-contrast-gold",
+    caption_style: str = "hormozi-gold",
     aspect_ratios: list[str] | None = None,
     remove_silence: bool = True,
     sync_render: bool = False,

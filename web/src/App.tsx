@@ -183,7 +183,7 @@ export default function App() {
   const meta = PAGE_TITLES[page];
 
   return (
-    <div className="min-h-screen flex bg-zinc-50 text-zinc-900 dark:bg-[#0a0a0b] dark:text-zinc-100">
+    <div className="min-h-screen flex bg-zinc-50 text-zinc-900 dark:bg-transparent dark:text-zinc-100">
       <Sidebar
         currentPage={page}
         onNavigate={(next) => setPage(next)}

@@ -189,7 +189,7 @@ class RenderJob(Base):
     status: Mapped[str] = mapped_column(String(32), nullable=False, default="queued")
     progress_pct: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
     stage: Mapped[str] = mapped_column(String(120), nullable=False, default="Queued for assembly")
-    caption_style: Mapped[str] = mapped_column(String(64), nullable=False, default="high-contrast-gold")
+    caption_style: Mapped[str] = mapped_column(String(64), nullable=False, default="hormozi-gold")
     aspect_ratios: Mapped[list[str]] = mapped_column(JSON, nullable=False, default=lambda: ["9:16"])
     remove_silence: Mapped[bool] = mapped_column(Boolean, nullable=False, default=True)
     silence_removed_sec: Mapped[float] = mapped_column(Float, nullable=False, default=0.0)

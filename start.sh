@@ -6,7 +6,7 @@ cd "$SCRIPT_DIR"
 
 echo "🚀 Starting Open Ad Ripper — Free AI Ad Ripper & Auto-Editor (AI Commerce Community)..."
 
-if [ ! -f .env ]; then
+if [ ! -f .env ] && [ -f .env.example ]; then
   echo "⚙️  First-time setup detected — creating .env from .env.example..."
   cp .env.example .env
 fi

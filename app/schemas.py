@@ -281,7 +281,7 @@ class AssembleRequest(BaseModel):
     script_id: int = Field(..., gt=0)
     clip_paths: list[str] = Field(default_factory=list)
     use_demo: bool = True
-    caption_style: str = "high-contrast-gold"
+    caption_style: str = "hormozi-gold"
     aspect_ratios: list[str] = Field(default_factory=lambda: ["9:16"])
     remove_silence: bool = True
     sync_render: bool = False
