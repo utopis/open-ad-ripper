@@ -225,8 +225,8 @@ export default function App() {
           )}
 
           {openingRip && (
-            <div className="rounded-xl border border-violet-500/30 bg-violet-500/10 px-4 py-2.5 text-xs text-violet-700 dark:text-violet-300 flex items-center gap-2">
-              <Loader2 className="h-3.5 w-3.5 animate-spin" />
+            <div className="rounded-lg border border-orange-500/35 bg-orange-500/10 px-4 py-2.5 text-xs font-mono text-orange-700 dark:text-orange-300 flex items-center gap-2">
+              <Loader2 className="h-3.5 w-3.5 animate-spin text-orange-500" />
               Loading rip timeline and scenes...
             </div>
           )}
@@ -237,17 +237,17 @@ export default function App() {
                 {[0, 1, 2, 3].map((i) => (
                   <div
                     key={i}
-                    className="h-28 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-[#111114] animate-pulse p-4"
+                    className="h-28 rounded-xl border border-zinc-200 dark:border-[#222229] bg-white dark:bg-[#111115] animate-pulse p-4"
                   >
-                    <div className="h-3 w-24 rounded bg-zinc-200 dark:bg-zinc-800" />
-                    <div className="mt-4 h-7 w-16 rounded bg-zinc-200 dark:bg-zinc-800" />
-                    <div className="mt-2 h-2.5 w-32 rounded bg-zinc-100 dark:bg-zinc-900" />
+                    <div className="h-3 w-24 rounded bg-zinc-200 dark:bg-[#222229]" />
+                    <div className="mt-4 h-7 w-16 rounded bg-zinc-200 dark:bg-[#222229]" />
+                    <div className="mt-2 h-2.5 w-32 rounded bg-zinc-100 dark:bg-[#1a1a20]" />
                   </div>
                 ))}
               </div>
-              <div className="h-64 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-[#111114] animate-pulse flex items-center justify-center text-xs text-zinc-500 gap-2">
-                <Loader2 className="h-4 w-4 animate-spin text-violet-500" />
-                Loading Open Ad Ripper workspace...
+              <div className="h-64 rounded-xl border border-zinc-200 dark:border-[#222229] bg-white dark:bg-[#111115] animate-pulse flex items-center justify-center text-xs font-mono text-zinc-500 gap-2">
+                <Loader2 className="h-4 w-4 animate-spin text-orange-500" />
+                Loading Open Ad Ripper editing bay...
               </div>
             </div>
           ) : (

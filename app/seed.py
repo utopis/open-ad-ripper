@@ -607,6 +607,13 @@ def seed_demo_data(db: Session, force_reset: bool = False) -> dict[str, int]:
             )
             rel = to_media_relpath(thumb_file) or ""
             scene_thumbs.append(rel)
+            if s_idx == 0:
+                real = Path(__file__).resolve().parent / "data" / "demo_creatives" / f"rip-{r_idx:02d}.webp"
+                if real.exists():
+                    # Real ad creative frame (shared demo pack) as the hero scene thumbnail
+                    from PIL import Image
+
+                    Image.open(real).convert("RGB").save(thumb_file, "PNG")
             if first_thumb_rel is None:
                 first_thumb_rel = rel
 

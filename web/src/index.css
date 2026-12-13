@@ -3,7 +3,8 @@
 @tailwind utilities;
 
 /* ============================================================================
-   AI Commerce Obsidian Pro Design System (Linear × Vercel × Stripe dark mode)
+   Cinema Editing Deck Design System (DaVinci Resolve × Premiere Pro Dark Bay)
+   Pitch Matte #08080a Canvas · #111115 Flat Decks · #222229 Hairlines · #f97316 Flame
    ============================================================================ */
 @layer base {
   html {
@@ -15,7 +16,7 @@
 
   html.dark {
     color-scheme: dark;
-    background-color: #06070c;
+    background-color: #08080a;
   }
 
   html:not(.dark) {
@@ -28,13 +29,11 @@
   }
 
   .dark body {
-    background-color: #06070c;
-    background-image: radial-gradient(
-      ellipse 80% 40% at 50% -10%,
-      rgba(124, 92, 255, 0.12),
-      transparent
-    );
-    background-attachment: fixed;
+    background-color: #08080a;
+  }
+
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   }
 
   table,
@@ -47,28 +46,31 @@
 }
 
 @layer utilities {
-  .obsidian-card {
-    transition: border-color 180ms cubic-bezier(0.22, 1, 0.36, 1),
-      box-shadow 180ms cubic-bezier(0.22, 1, 0.36, 1),
-      transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  .obsidian-card,
+  .deck-panel {
+    transition: border-color 150ms cubic-bezier(0.22, 1, 0.36, 1),
+      background-color 150ms cubic-bezier(0.22, 1, 0.36, 1);
   }
 }
 
-/* Glassmorphic card polish on dark surfaces */
+/* Flat matte editing deck surfaces with crisp 1px #222229 borders */
 .dark .obsidian-card,
+.dark .deck-panel,
 .dark [class*="dark:bg-[#111114]"][class*="rounded-xl"],
 .dark [class*="dark:bg-[#111114]"][class*="rounded-2xl"],
+.dark [class*="dark:bg-[#111115]"][class*="rounded-xl"],
+.dark [class*="dark:bg-[#111115]"][class*="rounded-2xl"],
 .dark [class*="dark:bg-[#131318]"][class*="rounded-xl"],
 .dark [class*="dark:bg-zinc-900"][class*="border"][class*="rounded-xl"],
 .dark [class*="dark:bg-zinc-900"][class*="border"][class*="rounded-2xl"] {
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05),
-    0 8px 24px -12px rgba(0, 0, 0, 0.65);
-  transition: border-color 180ms cubic-bezier(0.22, 1, 0.36, 1),
-    box-shadow 180ms cubic-bezier(0.22, 1, 0.36, 1),
-    background-color 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  background-color: #111115;
+  border-color: #222229;
+  box-shadow: none;
+  transition: border-color 150ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 150ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* Sleek Obsidian Pro scrollbars */
+/* Editing bay scrollbars with flame-orange hover */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
@@ -79,14 +81,14 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(113, 113, 122, 0.3);
+  background: rgba(113, 113, 122, 0.35);
   border-radius: 9999px;
 }
 
 .dark ::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.12);
+  background: #222229;
 }
 
 .dark ::-webkit-scrollbar-thumb:hover {
-  background: rgba(139, 92, 246, 0.45);
+  background: rgba(249, 115, 22, 0.65);
 }
